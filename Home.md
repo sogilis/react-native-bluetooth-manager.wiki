@@ -4,9 +4,11 @@ React native module work with bluetooth lte devices.
 
 ##TODO:
 
-##IOS: 
+###IOS:
+* clean connections 
 * characteristic discovery 
 * characteristic read, write, notify
+* multiple connects, disconnects from devices at same time
 
 ##Example app
 * Characteristic discovery screen
