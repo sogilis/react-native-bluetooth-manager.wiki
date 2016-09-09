@@ -10,6 +10,13 @@ React native module work with bluetooth lte devices.
 * characteristic read, write, notify
 * multiple connects, disconnects from devices at same time
 
+###Android:
+* Concurrency
+
+###Both:
+* Ensure all callbacks are related to the right service/device/whatever...
+* Make it clear that scan API is BLE only for now
+
 ##Example app
 * Characteristic discovery screen
 
