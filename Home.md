@@ -12,6 +12,7 @@ React native module work with bluetooth lte devices.
 
 ###Android:
 * Concurrency
+* Don't use address as an id?
 
 ###Both:
 * Ensure all callbacks are related to the right service/device/whatever...
