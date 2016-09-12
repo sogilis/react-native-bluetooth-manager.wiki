@@ -19,9 +19,12 @@ React native module work with bluetooth lte devices.
 * Properties (READ, WRITE, NOTIFY)
 
 ###Later:
+* Maybe include status (connected/disconnected) in device?
+* Maybe include bonded status in device?
 * Whether a service is primary or not
 * Descriptors
 * Write type (WRITE REQUEST?)
+* Known characteristic names?
 * Non-BLE discovery
 
 ##Example app
