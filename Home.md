@@ -17,6 +17,8 @@ React native module work with bluetooth lte devices.
 ###Both:
 * Ensure all callbacks are related to the right service/device/whatever...
 * Make it clear that scan API is BLE only for now
+* Descriptors
+* Non-BLE discovery
 
 ##Example app
 * Characteristic discovery screen
