@@ -16,8 +16,7 @@ React native module work with bluetooth lte devices.
 ###Both:
 * Ensure all callbacks are related to the right service/device/whatever...
 * Make it clear that scan API is BLE only for now
-* Properties (READ, WRITE, NOTIFY)
-* Device lost should be removed from the discovered devices list
+* Lost Devices should be removed from the list
 
 ###Later:
 * Maybe include status (connected/disconnected) in device?
